@@ -12,6 +12,6 @@ body:
     id: expected_outcome
     attributes:
       label: 期望结果
-      description: 描述希望完成的工作，以及如何判断需求已满足。
+      description: 描述希望完成的工作，列出可验证的结果，便于评审和测试。
     validations:
       required: true
