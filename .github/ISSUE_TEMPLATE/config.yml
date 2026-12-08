@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 私密漏洞报告
+    url: https://github.com/DealSquare/.github/security/advisories/new
+    about: 提交安全漏洞及脱敏复现信息。

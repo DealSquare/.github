@@ -1,0 +1,17 @@
+name: 功能建议
+description: 说明使用场景和希望实现的结果
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景和当前问题
+      description: 说明谁在什么场景下遇到了什么困难。
+    validations:
+      required: true
+  - type: textarea
+    id: expected_outcome
+    attributes:
+      label: 期望结果
+      description: 描述希望完成的工作，以及如何判断需求已满足。
+    validations:
+      required: true
